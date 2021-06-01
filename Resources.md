@@ -5,3 +5,6 @@
     PrintSomething() it is passed as an argument instead of a string. Therefore, you need to convert the pointer to a string.
 
 https://forum.unity.com/threads/cant-implement-jslib-functions-in-webgl-project-crash-occurs-on-build.1098142/#post-7072354
+
+How do I share a struct or class between C# and jslib?
+https://forum.unity.com/threads/how-do-i-share-a-struct-or-class-between-c-and-jslib.1118695/#post-7194355
